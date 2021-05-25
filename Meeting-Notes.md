@@ -1,15 +1,15 @@
 # Contents
 
 1. [Week 1](#week-1)
-2. Week 2
-3. Week 3
-4. Week 4
-5. Week 5
-6. Week 6
-7. Week 7
-8. Week 8
-9. Week 9
-10. Week 10
+2. [Week 2](#week-2)
+3. [Week 3](#week-3)
+4. [Week 4](#week-4)
+5. [Week 5](#week-5)
+6. [Week 6](#week-6)
+7. [Week 7](#week-7)
+8. [Week 8](#week-8)
+9. [Week 9](#week-9)
+10. [Week 10](#week-10)
 
 Below are the meeting notes organized by week.
 
