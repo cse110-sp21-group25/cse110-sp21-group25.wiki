@@ -4,7 +4,7 @@
 2. [Week 7](#week-7)
 3. [Week 8](#week-8)
 4. [Week 9](#week-9)
-5. [Week 10](#week-10)
+5. [Week 10]
 
 
 ## Week 6
