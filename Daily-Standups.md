@@ -6,6 +6,7 @@
 4. [Week 9](#week-9)
 5. [Week 10]
 
+Tip: Each date is written in MMDDYY
 
 ## Week 6
 
