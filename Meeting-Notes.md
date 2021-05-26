@@ -10,6 +10,7 @@
 8. [Week 8](#week-8)
 9. [Week 9]
 10. [Week 10]
+
 Below are the meeting notes organized by week.
 
 ## Week 1
