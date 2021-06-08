@@ -44,3 +44,9 @@ Tip: Each date is written in MMDDYY
 ## Week 9
 
 - [Monday 052421](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052421-standup.md)
+- [Tuesday 052521](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052521-standup.md)
+- [Wednesday 052621](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052621-standup.md)
+- [Thursday 052721](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052721-standup.md)
+- [Friday 052821](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052821-standup.md)
+- [Saturday 052921](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052921-standup.md)
+- [Sunday 053021](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/053021-standup.md)
