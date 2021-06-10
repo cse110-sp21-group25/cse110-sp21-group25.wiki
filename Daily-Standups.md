@@ -5,6 +5,7 @@
 3. [Week 8](#week-8)
 4. [Week 9](#week-9)
 5. [Week 10](#week-10)
+6. [Finals Week](#finals-week)
 
 Tip: Each date is written in MMDDYY
 
