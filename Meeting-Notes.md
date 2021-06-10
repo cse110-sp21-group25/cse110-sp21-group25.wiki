@@ -8,8 +8,8 @@
 6. [Week 6](#week-6)
 7. [Week 7](#week-7)
 8. [Week 8](#week-8)
-9. [Week 9]
-10. [Week 10]
+9. [Week 9](#week-9)
+10. [Week 10](#week-10)
 
 Below are the meeting notes organized by week.
 
@@ -65,3 +65,16 @@ N/A, groups were not assigned yet.
 - [051821-TA-Meeting.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/051821-TA-Meeting.md)
 - [051921-sprint-2-planning.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/051921-sprint-2-planning.md)
 - [052021-TA-Group-Showcase.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/052021-TA-Group-Showcase.md)
+
+
+## Week 9
+
+- [052521-TA-Meeting.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/052521-TA-Meeting.md)
+- [052721-TA-Group-Showcase.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/052721-TA-Group-Showcase.md)
+
+
+## Week 10
+
+- [053121-sprint-2-retrospective.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/053121-sprint-2-retrospective.md)
+- [053121-sprint-2-review.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/053121-sprint-2-review.md)
+- [060121-TA-Meeting.md](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/meetings/060121-TA-Meeting.md)
