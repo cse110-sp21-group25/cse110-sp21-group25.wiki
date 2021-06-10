@@ -4,7 +4,7 @@
 2. [Week 7](#week-7)
 3. [Week 8](#week-8)
 4. [Week 9](#week-9)
-5. [Week 10]
+5. [Week 10](#week-10)
 
 Tip: Each date is written in MMDDYY
 
@@ -50,3 +50,20 @@ Tip: Each date is written in MMDDYY
 - [Friday 052821](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052821-standup.md)
 - [Saturday 052921](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/052921-standup.md)
 - [Sunday 053021](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/053021-standup.md)
+
+
+## Week 10
+
+- [Monday 053121](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/053121-standup.md)
+- [Tuesday 060121](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060121-standup.md)
+- [Wednesday 060221](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060221-standup.md)
+- [Thursday 060321](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060321-standup.md)
+- [Friday 060421](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060421-standup.md)
+- [Saturday 060521](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060521-standup.md)
+- [Sunday 060621](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060621-standup.md)
+
+
+## Finals Week
+
+- [Monday 060721](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060721-standup.md)
+- [Tuesday 060821](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060821-standup.md)
