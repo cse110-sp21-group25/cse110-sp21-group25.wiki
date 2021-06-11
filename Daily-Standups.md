@@ -68,3 +68,5 @@ Tip: Each date is written in MMDDYY
 
 - [Monday 060721](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060721-standup.md)
 - [Tuesday 060821](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060821-standup.md)
+- [Wednesday 060921](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/060921-standup.md)
+- [Thursday 061021](https://github.com/cse110-sp21-group25/cse110-sp21-group25/blob/main/admin/standups/061021-standup.md)
